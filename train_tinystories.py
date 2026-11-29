@@ -8,7 +8,7 @@ if __name__ == "__main__":
         ["<|endoftext|>"],
     )
 
-    with open("tinystpries_vovabs.pkl", "wb") as f:
+    with open("tinystories_vocabs.pkl", "wb") as f:
         pickle.dump(vocabs, f)
-    with open("tinystpries_merges.pkl", "wb") as f:
+    with open("tinystories_merges.pkl", "wb") as f:
         pickle.dump(merges, f)
