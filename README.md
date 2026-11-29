@@ -48,3 +48,4 @@ gunzip owt_valid.txt.gz
 cd ..
 ```
 
+# cs336-a1
