@@ -34,8 +34,8 @@ if __name__ == "__main__":
     parser.add_argument("--t-warm", type=int, required=True)
     parser.add_argument("--t_final", type=int, required=True)
     parser.add_argument("--seed", type=int, default = 42)
-    parser.add_argument("--val-data", type = int, required=True)
-    parser.add_argument("--val-batch-size", required=True)
+    parser.add_argument("--val-data", required=True)
+    parser.add_argument("--val-batch-size", type=int, required=True)
 
     device = "cuda:0"
     dtype = torch.float32
